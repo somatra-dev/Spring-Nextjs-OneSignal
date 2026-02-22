@@ -1,0 +1,13 @@
+POST http://localhost:8080/api/notifications/send
+Content-Type: application/json
+Accept: application/json
+
+{
+  "title": "Hello",
+  "message": "This is a test push notification",
+  "includedSegments": ["All"],
+  "url": "https://example.com",
+  "data": {
+    "source": "sent.http"
+  }
+}

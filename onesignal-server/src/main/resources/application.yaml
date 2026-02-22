@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: onesignal-server
+
+onesignal:
+  app-id: ${APP_ID:}
+  rest-api-key: ${REST_API_KEY:}
